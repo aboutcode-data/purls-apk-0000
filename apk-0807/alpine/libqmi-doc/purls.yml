@@ -168,3 +168,4 @@
 - pkg:apk/alpine/libqmi-doc@1.38.0_git20261005-r0?arch=x86&distro=edge
 - pkg:apk/alpine/libqmi-doc@1.38.0_git20261005-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/libqmi-doc@1.38.0_git20261115-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/libqmi-doc@1.38.0_git20261115-r0?arch=armhf&distro=edge
