@@ -111,3 +111,4 @@
 - pkg:apk/alpine/postgresql-uint@1.20260630-r1?arch=ppc64le&distro=edge
 - pkg:apk/alpine/postgresql-uint@1.20260630-r1?arch=riscv64&distro=edge
 - pkg:apk/alpine/postgresql-uint@1.20260630-r1?arch=s390x&distro=edge
+- pkg:apk/alpine/postgresql-uint@1.20260630-r1?arch=x86_64&distro=edge
