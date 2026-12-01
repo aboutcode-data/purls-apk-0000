@@ -1,3 +1,4 @@
+- pkg:apk/alpine/postgresql-mysql_fdw@2.10.0-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/postgresql-mysql_fdw@2.6.1-r1?arch=aarch64&distro=v3.15
 - pkg:apk/alpine/postgresql-mysql_fdw@2.6.1-r1?arch=armhf&distro=v3.15
 - pkg:apk/alpine/postgresql-mysql_fdw@2.6.1-r1?arch=armv7&distro=v3.15
