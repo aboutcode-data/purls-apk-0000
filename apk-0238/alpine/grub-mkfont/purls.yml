@@ -127,3 +127,4 @@
 - pkg:apk/alpine/grub-mkfont@2.16-r2?arch=ppc64le&distro=edge
 - pkg:apk/alpine/grub-mkfont@2.16-r2?arch=riscv64&distro=edge
 - pkg:apk/alpine/grub-mkfont@2.16-r3?arch=aarch64&distro=edge
+- pkg:apk/alpine/grub-mkfont@2.16-r3?arch=x86&distro=edge
