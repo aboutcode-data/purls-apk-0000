@@ -47,3 +47,4 @@
 - pkg:apk/alpine/git-annex-zsh-completion@10.20261026-r0?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/git-annex-zsh-completion@10.20261113-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/git-annex-zsh-completion@10.20261113-r0?arch=x86_64&distro=edge
+- pkg:apk/alpine/git-annex-zsh-completion@10.20261113-r1?arch=aarch64&distro=edge
