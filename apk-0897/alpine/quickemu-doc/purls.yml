@@ -1,5 +1,6 @@
 - pkg:apk/alpine/quickemu-doc@4.9.10-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/quickemu-doc@4.9.10-r0?arch=loongarch64&distro=edge
+- pkg:apk/alpine/quickemu-doc@4.9.10-r0?arch=riscv64&distro=edge
 - pkg:apk/alpine/quickemu-doc@4.9.7-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/quickemu-doc@4.9.7-r0?arch=loongarch64&distro=edge
 - pkg:apk/alpine/quickemu-doc@4.9.7-r0?arch=riscv64&distro=edge
