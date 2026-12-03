@@ -60,3 +60,4 @@
 - pkg:apk/alpine/biboumi-doc@9.0_git20251207-r1?arch=loongarch64&distro=edge
 - pkg:apk/alpine/biboumi-doc@9.0_git20251207-r1?arch=ppc64le&distro=edge
 - pkg:apk/alpine/biboumi-doc@9.0_git20251207-r1?arch=riscv64&distro=edge
+- pkg:apk/alpine/biboumi-doc@9.0_git20251207-r1?arch=s390x&distro=edge
