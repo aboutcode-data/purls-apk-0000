@@ -1161,3 +1161,4 @@
 - pkg:apk/alpine/jool-modules-lts@7.3.7-r1?arch=x86&distro=edge
 - pkg:apk/alpine/jool-modules-lts@7.3.7-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/jool-modules-lts@7.3.7-r2?arch=aarch64&distro=edge
+- pkg:apk/alpine/jool-modules-lts@7.3.7-r2?arch=armv7&distro=edge
