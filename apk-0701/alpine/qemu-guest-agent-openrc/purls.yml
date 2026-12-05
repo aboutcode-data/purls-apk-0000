@@ -151,6 +151,7 @@
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.0.1-r0?arch=s390x&distro=edge
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.0.1-r0?arch=s390x&distro=latest-stable
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.0.1-r0?arch=x86&distro=edge
+- pkg:apk/alpine/qemu-guest-agent-openrc@11.0.1-r0?arch=x86&distro=latest-stable
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.0.1-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.0.1-r0?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.0.2-r0?arch=aarch64&distro=edge
@@ -254,6 +255,7 @@
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.1.4-r0?arch=s390x&distro=edge
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.1.4-r0?arch=s390x&distro=latest-stable
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.1.4-r0?arch=x86&distro=edge
+- pkg:apk/alpine/qemu-guest-agent-openrc@11.1.4-r0?arch=x86&distro=latest-stable
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.1.4-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.1.4-r1?arch=aarch64&distro=edge
 - pkg:apk/alpine/qemu-guest-agent-openrc@11.1.4-r1?arch=armv7&distro=edge
