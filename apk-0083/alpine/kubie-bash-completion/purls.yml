@@ -74,5 +74,6 @@
 - pkg:apk/alpine/kubie-bash-completion@0.28.0-r1?arch=ppc64le&distro=edge
 - pkg:apk/alpine/kubie-bash-completion@0.28.0-r1?arch=ppc64le&distro=latest-stable
 - pkg:apk/alpine/kubie-bash-completion@0.28.0-r1?arch=riscv64&distro=edge
+- pkg:apk/alpine/kubie-bash-completion@0.28.0-r1?arch=riscv64&distro=latest-stable
 - pkg:apk/alpine/kubie-bash-completion@0.28.0-r1?arch=x86&distro=edge
 - pkg:apk/alpine/kubie-bash-completion@0.28.0-r1?arch=x86_64&distro=edge
