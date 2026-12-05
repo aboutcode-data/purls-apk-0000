@@ -45,3 +45,4 @@
 - pkg:apk/alpine/resources@1.9.1-r1?arch=riscv64&distro=edge
 - pkg:apk/alpine/resources@1.9.1-r1?arch=x86&distro=edge
 - pkg:apk/alpine/resources@1.9.1-r1?arch=x86_64&distro=edge
+- pkg:apk/alpine/resources@51.0-r0?arch=aarch64&distro=edge
