@@ -20,3 +20,4 @@
 - pkg:apk/alpine/u-boot-starfive@2026.10-r1?arch=riscv64&distro=edge
 - pkg:apk/alpine/u-boot-starfive@2026.10-r2?arch=riscv64&distro=edge
 - pkg:apk/alpine/u-boot-starfive@2026.10-r3?arch=riscv64&distro=edge
+- pkg:apk/alpine/u-boot-starfive@2026.10-r3?arch=riscv64&distro=latest-stable
