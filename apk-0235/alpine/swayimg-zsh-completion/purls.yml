@@ -66,4 +66,5 @@
 - pkg:apk/alpine/swayimg-zsh-completion@5.7-r1?arch=ppc64le&distro=edge
 - pkg:apk/alpine/swayimg-zsh-completion@5.7-r1?arch=ppc64le&distro=latest-stable
 - pkg:apk/alpine/swayimg-zsh-completion@5.7-r1?arch=x86&distro=edge
+- pkg:apk/alpine/swayimg-zsh-completion@5.7-r1?arch=x86&distro=latest-stable
 - pkg:apk/alpine/swayimg-zsh-completion@5.7-r1?arch=x86_64&distro=edge
