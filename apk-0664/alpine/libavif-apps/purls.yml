@@ -146,3 +146,4 @@
 - pkg:apk/alpine/libavif-apps@1.4.2-r0?arch=x86&distro=edge
 - pkg:apk/alpine/libavif-apps@1.4.2-r0?arch=x86&distro=latest-stable
 - pkg:apk/alpine/libavif-apps@1.4.2-r0?arch=x86_64&distro=edge
+- pkg:apk/alpine/libavif-apps@1.4.2-r0?arch=x86_64&distro=latest-stable
