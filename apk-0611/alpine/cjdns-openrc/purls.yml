@@ -75,5 +75,6 @@
 - pkg:apk/alpine/cjdns-openrc@22.3-r1?arch=armhf&distro=edge
 - pkg:apk/alpine/cjdns-openrc@22.3-r1?arch=armhf&distro=latest-stable
 - pkg:apk/alpine/cjdns-openrc@22.3-r1?arch=armv7&distro=edge
+- pkg:apk/alpine/cjdns-openrc@22.3-r1?arch=armv7&distro=latest-stable
 - pkg:apk/alpine/cjdns-openrc@22.3-r1?arch=x86&distro=edge
 - pkg:apk/alpine/cjdns-openrc@22.3-r1?arch=x86_64&distro=edge
