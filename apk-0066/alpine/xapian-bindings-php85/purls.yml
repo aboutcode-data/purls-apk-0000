@@ -60,3 +60,4 @@
 - pkg:apk/alpine/xapian-bindings-php85@2.0.0-r2?arch=x86&distro=edge
 - pkg:apk/alpine/xapian-bindings-php85@2.0.0-r2?arch=x86&distro=latest-stable
 - pkg:apk/alpine/xapian-bindings-php85@2.0.0-r2?arch=x86_64&distro=edge
+- pkg:apk/alpine/xapian-bindings-php85@2.0.0-r2?arch=x86_64&distro=latest-stable
