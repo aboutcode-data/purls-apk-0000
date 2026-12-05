@@ -20,3 +20,4 @@
 - pkg:apk/alpine/grub-xenhost@2.14-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/grub-xenhost@2.14-r2?arch=x86_64&distro=edge
 - pkg:apk/alpine/grub-xenhost@2.16-r2?arch=x86_64&distro=edge
+- pkg:apk/alpine/grub-xenhost@2.16-r4?arch=x86_64&distro=edge
