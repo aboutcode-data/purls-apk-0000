@@ -1318,3 +1318,4 @@
 - pkg:apk/alpine/zfs-lts-dev@7.3.7-r3?arch=x86_64&distro=edge
 - pkg:apk/alpine/zfs-lts-dev@7.3.8-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/zfs-lts-dev@7.3.8-r0?arch=armv7&distro=edge
+- pkg:apk/alpine/zfs-lts-dev@7.3.8-r0?arch=loongarch64&distro=edge
