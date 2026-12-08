@@ -20,3 +20,4 @@
 - pkg:apk/alpine/linux-asahi-dev@7.3.3_p1-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/linux-asahi-dev@7.3.3_p2-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/linux-asahi-dev@7.3.6_p1-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/linux-asahi-dev@7.3.7_p1-r0?arch=aarch64&distro=edge
