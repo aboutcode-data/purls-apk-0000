@@ -24,3 +24,4 @@
 - pkg:apk/alpine/qqc2-suru-style-qt5@0.20261113-r1?arch=aarch64&distro=edge
 - pkg:apk/alpine/qqc2-suru-style-qt5@0.20261113-r1?arch=armv7&distro=edge
 - pkg:apk/alpine/qqc2-suru-style-qt5@0.20261113-r1?arch=loongarch64&distro=edge
+- pkg:apk/alpine/qqc2-suru-style-qt5@0.20261113-r1?arch=ppc64le&distro=edge
