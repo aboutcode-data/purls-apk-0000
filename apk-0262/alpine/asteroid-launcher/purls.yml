@@ -73,3 +73,4 @@
 - pkg:apk/alpine/asteroid-launcher@2.1_git20260909-r2?arch=armv7&distro=edge
 - pkg:apk/alpine/asteroid-launcher@2.1_git20260909-r2?arch=ppc64le&distro=edge
 - pkg:apk/alpine/asteroid-launcher@2.1_git20260909-r2?arch=s390x&distro=edge
+- pkg:apk/alpine/asteroid-launcher@2.1_git20260909-r2?arch=x86&distro=edge
