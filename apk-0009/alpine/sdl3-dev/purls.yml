@@ -125,6 +125,7 @@
 - pkg:apk/alpine/sdl3-dev@3.4.20-r0?arch=x86&distro=latest-stable
 - pkg:apk/alpine/sdl3-dev@3.4.20-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/sdl3-dev@3.4.20-r0?arch=x86_64&distro=latest-stable
+- pkg:apk/alpine/sdl3-dev@3.4.22-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/sdl3-dev@3.4.4-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/sdl3-dev@3.4.4-r0?arch=armhf&distro=edge
 - pkg:apk/alpine/sdl3-dev@3.4.4-r0?arch=armv7&distro=edge
