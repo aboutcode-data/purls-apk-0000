@@ -1248,3 +1248,4 @@
 - pkg:apk/alpine/xtables-addons-lts@7.3.7-r2?arch=s390x&distro=edge
 - pkg:apk/alpine/xtables-addons-lts@7.3.7-r2?arch=x86&distro=edge
 - pkg:apk/alpine/xtables-addons-lts@7.3.7-r2?arch=x86_64&distro=edge
+- pkg:apk/alpine/xtables-addons-lts@7.3.8-r0?arch=aarch64&distro=edge
