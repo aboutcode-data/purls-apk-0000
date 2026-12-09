@@ -121,4 +121,5 @@
 - pkg:apk/alpine/dbus-daemon-launch-helper@1.16.4-r1?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/dbus-daemon-launch-helper@1.16.6-r0?arch=aarch64&distro=latest-stable
 - pkg:apk/alpine/dbus-daemon-launch-helper@1.16.6-r0?arch=armhf&distro=latest-stable
+- pkg:apk/alpine/dbus-daemon-launch-helper@1.16.6-r0?arch=armv7&distro=latest-stable
 - pkg:apk/alpine/dbus-daemon-launch-helper@1.16.6-r0?arch=x86_64&distro=edge
