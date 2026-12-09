@@ -3,3 +3,4 @@
 - pkg:apk/alpine/cinny-web@4.11.1-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/cinny-web@4.11.1-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/cinny-web@5.0.1-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/cinny-web@5.0.1-r0?arch=x86_64&distro=edge
