@@ -159,3 +159,4 @@
 - pkg:apk/alpine/mkosi-doc@27.1_git20261125-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/mkosi-doc@27.1_git20261125-r0?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/mkosi-doc@27.1_git20261209-r1?arch=aarch64&distro=edge
+- pkg:apk/alpine/mkosi-doc@27.1_git20261209-r1?arch=armhf&distro=edge
