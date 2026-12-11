@@ -461,3 +461,4 @@
 - pkg:apk/alpine/bind-libs@9.20.30-r2?arch=x86&distro=edge
 - pkg:apk/alpine/bind-libs@9.20.30-r2?arch=x86_64&distro=edge
 - pkg:apk/alpine/bind-libs@9.20.30-r3?arch=aarch64&distro=edge
+- pkg:apk/alpine/bind-libs@9.20.30-r3?arch=armhf&distro=edge
