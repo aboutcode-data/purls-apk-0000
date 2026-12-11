@@ -161,3 +161,4 @@
 - pkg:apk/alpine/mkosi-pyc@27.1_git20261209-r1?arch=aarch64&distro=edge
 - pkg:apk/alpine/mkosi-pyc@27.1_git20261209-r1?arch=armhf&distro=edge
 - pkg:apk/alpine/mkosi-pyc@27.1_git20261209-r1?arch=loongarch64&distro=edge
+- pkg:apk/alpine/mkosi-pyc@27.1_git20261209-r1?arch=ppc64le&distro=edge
