@@ -101,3 +101,4 @@
 - pkg:apk/alpine/dotnet10-templates@10.0.404-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/dotnet10-templates@10.0.404-r0?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/dotnet10-templates@10.0.405-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/dotnet10-templates@10.0.405-r0?arch=x86_64&distro=edge
