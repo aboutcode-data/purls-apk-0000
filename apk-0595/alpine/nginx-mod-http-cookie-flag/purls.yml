@@ -410,3 +410,4 @@
 - pkg:apk/alpine/nginx-mod-http-cookie-flag@1.30.8-r4?arch=x86_64&distro=edge
 - pkg:apk/alpine/nginx-mod-http-cookie-flag@1.30.8-r4?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/nginx-mod-http-cookie-flag@1.30.9-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/nginx-mod-http-cookie-flag@1.30.9-r0?arch=armhf&distro=edge
