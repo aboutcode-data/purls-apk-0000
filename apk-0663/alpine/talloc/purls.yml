@@ -177,3 +177,4 @@
 - pkg:apk/alpine/talloc@2.4.4-r1?arch=x86&distro=latest-stable
 - pkg:apk/alpine/talloc@2.4.4-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/talloc@2.4.4-r1?arch=x86_64&distro=latest-stable
+- pkg:apk/alpine/talloc@2.5.0-r0?arch=aarch64&distro=edge
