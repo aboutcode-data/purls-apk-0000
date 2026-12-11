@@ -1,2 +1,3 @@
 - pkg:apk/alpine/asahi-scripts@20240822-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/asahi-scripts@20240822-r0?arch=aarch64&distro=latest-stable
+- pkg:apk/alpine/asahi-scripts@20261205-r0?arch=aarch64&distro=edge
