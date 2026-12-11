@@ -52,4 +52,5 @@
 - pkg:apk/alpine/git-annex@10.20261113-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/git-annex@10.20261113-r1?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/git-annex@10.20261208-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/git-annex@10.20261208-r0?arch=aarch64&distro=latest-stable
 - pkg:apk/alpine/git-annex@10.20261208-r0?arch=x86_64&distro=edge
