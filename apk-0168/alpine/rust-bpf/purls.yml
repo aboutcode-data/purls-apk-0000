@@ -1,1 +1,2 @@
 - pkg:apk/alpine/rust-bpf@1.100.1-r2?arch=aarch64&distro=edge
+- pkg:apk/alpine/rust-bpf@1.100.1-r2?arch=armhf&distro=edge
