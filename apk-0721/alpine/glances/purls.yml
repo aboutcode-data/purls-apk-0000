@@ -259,3 +259,4 @@
 - pkg:apk/alpine/glances@4.5.9-r0?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/glances@5.0.0.1-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/glances@5.0.0.1-r0?arch=armhf&distro=edge
+- pkg:apk/alpine/glances@5.0.0.1-r0?arch=loongarch64&distro=edge
