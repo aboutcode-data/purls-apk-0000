@@ -153,3 +153,4 @@
 - pkg:apk/alpine/gdal-driver-adbc@3.13.3-r6?arch=aarch64&distro=edge
 - pkg:apk/alpine/gdal-driver-adbc@3.13.3-r6?arch=armhf&distro=edge
 - pkg:apk/alpine/gdal-driver-adbc@3.13.3-r6?arch=loongarch64&distro=edge
+- pkg:apk/alpine/gdal-driver-adbc@3.13.3-r6?arch=ppc64le&distro=edge
