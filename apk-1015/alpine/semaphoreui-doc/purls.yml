@@ -106,3 +106,4 @@
 - pkg:apk/alpine/semaphoreui-doc@2.19.17-r0?arch=x86&distro=edge
 - pkg:apk/alpine/semaphoreui-doc@2.19.17-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/semaphoreui-doc@2.20.23-r0?arch=armhf&distro=edge
+- pkg:apk/alpine/semaphoreui-doc@2.20.23-r0?arch=loongarch64&distro=edge
