@@ -1191,3 +1191,4 @@
 - pkg:apk/alpine/jool-modules-lts@7.3.9-r0?arch=aarch64&distro=latest-stable
 - pkg:apk/alpine/jool-modules-lts@7.3.9-r0?arch=armv7&distro=latest-stable
 - pkg:apk/alpine/jool-modules-lts@7.3.9-r0?arch=loongarch64&distro=latest-stable
+- pkg:apk/alpine/jool-modules-lts@7.3.9-r0?arch=ppc64le&distro=latest-stable
