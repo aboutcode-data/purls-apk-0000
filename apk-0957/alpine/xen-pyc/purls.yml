@@ -181,3 +181,4 @@
 - pkg:apk/alpine/xen-pyc@4.22.1-r2?arch=aarch64&distro=edge
 - pkg:apk/alpine/xen-pyc@4.22.1-r2?arch=armv7&distro=edge
 - pkg:apk/alpine/xen-pyc@4.22.1-r2?arch=x86_64&distro=edge
+- pkg:apk/alpine/xen-pyc@4.22.1-r3?arch=aarch64&distro=latest-stable
