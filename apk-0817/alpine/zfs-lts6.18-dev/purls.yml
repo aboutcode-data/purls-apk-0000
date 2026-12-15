@@ -64,3 +64,4 @@
 - pkg:apk/alpine/zfs-lts6.18-dev@6.18.68-r0?arch=armv7&distro=latest-stable
 - pkg:apk/alpine/zfs-lts6.18-dev@6.18.68-r0?arch=loongarch64&distro=latest-stable
 - pkg:apk/alpine/zfs-lts6.18-dev@6.18.68-r0?arch=ppc64le&distro=latest-stable
+- pkg:apk/alpine/zfs-lts6.18-dev@6.18.68-r0?arch=riscv64&distro=latest-stable
