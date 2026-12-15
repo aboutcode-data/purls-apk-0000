@@ -206,3 +206,4 @@
 - pkg:apk/alpine/lighttpd@1.4.85-r1?arch=armv7&distro=edge
 - pkg:apk/alpine/lighttpd@1.4.85-r1?arch=loongarch64&distro=edge
 - pkg:apk/alpine/lighttpd@1.4.85-r1?arch=ppc64le&distro=edge
+- pkg:apk/alpine/lighttpd@1.4.85-r1?arch=s390x&distro=edge
