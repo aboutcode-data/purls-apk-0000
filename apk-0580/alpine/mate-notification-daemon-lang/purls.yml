@@ -142,3 +142,4 @@
 - pkg:apk/alpine/mate-notification-daemon-lang@1.28.0-r1?arch=armhf&distro=edge
 - pkg:apk/alpine/mate-notification-daemon-lang@1.28.0-r1?arch=armv7&distro=edge
 - pkg:apk/alpine/mate-notification-daemon-lang@1.28.0-r1?arch=ppc64le&distro=edge
+- pkg:apk/alpine/mate-notification-daemon-lang@1.28.0-r1?arch=x86&distro=edge
