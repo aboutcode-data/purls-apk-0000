@@ -117,3 +117,4 @@
 - pkg:apk/alpine/flickcurl-dev@1.26-r6?arch=x86_64&distro=v3.22
 - pkg:apk/alpine/flickcurl-dev@1.26-r7?arch=aarch64&distro=edge
 - pkg:apk/alpine/flickcurl-dev@1.26-r7?arch=armhf&distro=edge
+- pkg:apk/alpine/flickcurl-dev@1.26-r7?arch=armv7&distro=edge
