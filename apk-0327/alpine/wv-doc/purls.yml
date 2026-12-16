@@ -145,3 +145,4 @@
 - pkg:apk/alpine/wv-doc@1.2.9-r8?arch=armhf&distro=edge
 - pkg:apk/alpine/wv-doc@1.2.9-r8?arch=armv7&distro=edge
 - pkg:apk/alpine/wv-doc@1.2.9-r8?arch=ppc64le&distro=edge
+- pkg:apk/alpine/wv-doc@1.2.9-r8?arch=x86&distro=edge
