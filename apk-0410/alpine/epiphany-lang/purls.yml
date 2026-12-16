@@ -193,3 +193,4 @@
 - pkg:apk/alpine/epiphany-lang@50.6-r1?arch=armv7&distro=edge
 - pkg:apk/alpine/epiphany-lang@50.6-r1?arch=ppc64le&distro=edge
 - pkg:apk/alpine/epiphany-lang@50.6-r1?arch=x86&distro=edge
+- pkg:apk/alpine/epiphany-lang@50.6-r1?arch=x86_64&distro=edge
