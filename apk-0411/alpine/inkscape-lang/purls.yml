@@ -168,3 +168,4 @@
 - pkg:apk/alpine/inkscape-lang@1.4.2-r9?arch=armv7&distro=edge
 - pkg:apk/alpine/inkscape-lang@1.4.2-r9?arch=ppc64le&distro=edge
 - pkg:apk/alpine/inkscape-lang@1.4.2-r9?arch=x86&distro=edge
+- pkg:apk/alpine/inkscape-lang@1.4.2-r9?arch=x86_64&distro=edge
