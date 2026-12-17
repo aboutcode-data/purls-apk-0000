@@ -205,6 +205,7 @@
 - pkg:apk/alpine/mycorrhiza-doc@1.16.1-r0?arch=ppc64le&distro=edge
 - pkg:apk/alpine/mycorrhiza-doc@1.16.1-r0?arch=s390x&distro=edge
 - pkg:apk/alpine/mycorrhiza-doc@1.16.1-r0?arch=x86&distro=edge
+- pkg:apk/alpine/mycorrhiza-doc@1.16.1-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/mycorrhiza-doc@1.9.0-r6?arch=aarch64&distro=v3.16
 - pkg:apk/alpine/mycorrhiza-doc@1.9.0-r6?arch=armhf&distro=v3.16
 - pkg:apk/alpine/mycorrhiza-doc@1.9.0-r6?arch=armv7&distro=v3.16
