@@ -1,1 +1,2 @@
 - pkg:apk/alpine/tmpreaper@1.6.18-r0?arch=loongarch64&distro=edge
+- pkg:apk/alpine/tmpreaper@1.6.18-r0?arch=ppc64le&distro=edge
