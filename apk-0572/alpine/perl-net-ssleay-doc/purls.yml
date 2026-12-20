@@ -168,3 +168,4 @@
 - pkg:apk/alpine/perl-net-ssleay-doc@1.96-r1?arch=x86&distro=latest-stable
 - pkg:apk/alpine/perl-net-ssleay-doc@1.96-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/perl-net-ssleay-doc@1.96-r1?arch=x86_64&distro=latest-stable
+- pkg:apk/alpine/perl-net-ssleay-doc@2.00-r0?arch=armhf&distro=edge
