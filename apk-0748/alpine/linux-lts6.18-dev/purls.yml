@@ -81,3 +81,4 @@
 - pkg:apk/alpine/linux-lts6.18-dev@6.18.69-r0?arch=x86&distro=latest-stable
 - pkg:apk/alpine/linux-lts6.18-dev@6.18.69-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/linux-lts6.18-dev@6.18.69-r0?arch=x86_64&distro=latest-stable
+- pkg:apk/alpine/linux-lts6.18-dev@6.18.69-r1?arch=loongarch64&distro=edge
