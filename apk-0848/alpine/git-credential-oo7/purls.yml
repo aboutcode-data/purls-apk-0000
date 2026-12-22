@@ -1,1 +1,2 @@
 - pkg:apk/alpine/git-credential-oo7@0.7.3-r2?arch=aarch64&distro=edge
+- pkg:apk/alpine/git-credential-oo7@0.7.3-r2?arch=armhf&distro=edge
