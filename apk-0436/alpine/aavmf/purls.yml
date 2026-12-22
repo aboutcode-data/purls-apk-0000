@@ -13,3 +13,4 @@
 - pkg:apk/alpine/aavmf@0.0.202611-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/aavmf@0.0.202611-r0?arch=aarch64&distro=latest-stable
 - pkg:apk/alpine/aavmf@0.0.202611-r1?arch=aarch64&distro=latest-stable
+- pkg:apk/alpine/aavmf@0.0.202611-r2?arch=aarch64&distro=edge
