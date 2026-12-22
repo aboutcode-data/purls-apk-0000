@@ -1,3 +1,4 @@
+- pkg:apk/alpine/mozphab@2.28.0-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/mozphab@2.28.0-r0?arch=loongarch64&distro=edge
 - pkg:apk/alpine/mozphab@2.28.0-r0?arch=ppc64le&distro=edge
 - pkg:apk/alpine/mozphab@2.28.0-r0?arch=s390x&distro=edge
