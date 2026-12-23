@@ -1,2 +1,3 @@
 - pkg:apk/alpine/wiimms-szs-tools-doc@2.26a-r0?arch=x86&distro=edge
 - pkg:apk/alpine/wiimms-szs-tools-doc@2.26a-r0?arch=x86_64&distro=edge
+- pkg:apk/alpine/wiimms-szs-tools-doc@2.26a-r1?arch=x86&distro=edge
