@@ -153,3 +153,4 @@
 - pkg:apk/alpine/libhdhomerun-libs@20250815-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/libhdhomerun-libs@20250815-r1?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/libhdhomerun-libs@20250815-r2?arch=aarch64&distro=edge
+- pkg:apk/alpine/libhdhomerun-libs@20250815-r2?arch=armhf&distro=edge
