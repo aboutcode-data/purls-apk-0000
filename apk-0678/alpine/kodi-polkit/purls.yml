@@ -56,6 +56,7 @@
 - pkg:apk/alpine/kodi-polkit@21.3-r11?arch=aarch64&distro=edge
 - pkg:apk/alpine/kodi-polkit@21.3-r11?arch=armv7&distro=edge
 - pkg:apk/alpine/kodi-polkit@21.3-r11?arch=ppc64le&distro=edge
+- pkg:apk/alpine/kodi-polkit@21.3-r11?arch=s390x&distro=edge
 - pkg:apk/alpine/kodi-polkit@21.3-r1?arch=aarch64&distro=edge
 - pkg:apk/alpine/kodi-polkit@21.3-r1?arch=aarch64&distro=latest-stable
 - pkg:apk/alpine/kodi-polkit@21.3-r1?arch=armv7&distro=edge
