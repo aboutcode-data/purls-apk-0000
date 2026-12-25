@@ -58,6 +58,7 @@
 - pkg:apk/alpine/mise@2026.10.24-r0?arch=ppc64le&distro=latest-stable
 - pkg:apk/alpine/mise@2026.10.24-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/mise@2026.10.24-r0?arch=x86_64&distro=latest-stable
+- pkg:apk/alpine/mise@2026.12.16-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/mise@2026.12.6-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/mise@2026.12.6-r0?arch=loongarch64&distro=edge
 - pkg:apk/alpine/mise@2026.12.6-r0?arch=ppc64le&distro=edge
