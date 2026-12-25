@@ -112,6 +112,7 @@
 - pkg:apk/alpine/patchelf@0.19.3-r0?arch=armhf&distro=edge
 - pkg:apk/alpine/patchelf@0.19.3-r0?arch=armv7&distro=edge
 - pkg:apk/alpine/patchelf@0.19.3-r0?arch=loongarch64&distro=edge
+- pkg:apk/alpine/patchelf@0.19.3-r0?arch=ppc64le&distro=edge
 - pkg:apk/alpine/patchelf@0.9-r1?arch=armhf&distro=v3.5
 - pkg:apk/alpine/patchelf@0.9-r1?arch=x86&distro=v3.5
 - pkg:apk/alpine/patchelf@0.9-r1?arch=x86_64&distro=v3.5
