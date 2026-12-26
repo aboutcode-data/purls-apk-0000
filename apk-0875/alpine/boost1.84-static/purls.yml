@@ -90,3 +90,4 @@
 - pkg:apk/alpine/boost1.84-static@1.84.0-r8?arch=aarch64&distro=edge
 - pkg:apk/alpine/boost1.84-static@1.84.0-r8?arch=armhf&distro=edge
 - pkg:apk/alpine/boost1.84-static@1.84.0-r8?arch=armv7&distro=edge
+- pkg:apk/alpine/boost1.84-static@1.84.0-r8?arch=x86&distro=edge
