@@ -91,3 +91,4 @@
 - pkg:apk/alpine/py3-lark-parser@1.2.2-r2?arch=aarch64&distro=edge
 - pkg:apk/alpine/py3-lark-parser@1.2.2-r2?arch=armhf&distro=edge
 - pkg:apk/alpine/py3-lark-parser@1.2.2-r2?arch=armv7&distro=edge
+- pkg:apk/alpine/py3-lark-parser@1.2.2-r2?arch=x86&distro=edge

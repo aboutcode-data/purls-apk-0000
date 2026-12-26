@@ -221,3 +221,4 @@
 - pkg:apk/alpine/py3-pip@26.2.1-r2?arch=aarch64&distro=edge
 - pkg:apk/alpine/py3-pip@26.2.1-r2?arch=armhf&distro=edge
 - pkg:apk/alpine/py3-pip@26.2.1-r2?arch=armv7&distro=edge
+- pkg:apk/alpine/py3-pip@26.2.1-r2?arch=x86&distro=edge
