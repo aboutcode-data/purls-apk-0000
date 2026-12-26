@@ -155,3 +155,4 @@
 - pkg:apk/alpine/brotli-dev@1.2.1-r1?arch=armhf&distro=edge
 - pkg:apk/alpine/brotli-dev@1.2.1-r1?arch=armv7&distro=edge
 - pkg:apk/alpine/brotli-dev@1.2.1-r1?arch=x86&distro=edge
+- pkg:apk/alpine/brotli-dev@1.2.1-r1?arch=x86_64&distro=edge
