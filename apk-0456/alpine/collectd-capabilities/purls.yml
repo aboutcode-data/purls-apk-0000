@@ -130,3 +130,4 @@
 - pkg:apk/alpine/collectd-capabilities@5.12.0-r29?arch=aarch64&distro=edge
 - pkg:apk/alpine/collectd-capabilities@5.12.0-r29?arch=armhf&distro=edge
 - pkg:apk/alpine/collectd-capabilities@5.12.0-r29?arch=armv7&distro=edge
+- pkg:apk/alpine/collectd-capabilities@5.12.0-r29?arch=x86_64&distro=edge
