@@ -105,5 +105,6 @@
 - pkg:apk/alpine/rng-tools-extra@6.17-r2?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/rng-tools-extra@6.17-r3?arch=aarch64&distro=edge
 - pkg:apk/alpine/rng-tools-extra@6.17-r3?arch=armhf&distro=edge
+- pkg:apk/alpine/rng-tools-extra@6.17-r3?arch=armv7&distro=edge
 - pkg:apk/alpine/rng-tools-extra@6.17-r3?arch=x86&distro=edge
 - pkg:apk/alpine/rng-tools-extra@6.17-r3?arch=x86_64&distro=edge
