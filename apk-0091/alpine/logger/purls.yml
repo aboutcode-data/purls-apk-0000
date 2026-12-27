@@ -266,5 +266,6 @@
 - pkg:apk/alpine/logger@2.42.4-r5?arch=armhf&distro=edge
 - pkg:apk/alpine/logger@2.42.4-r5?arch=armv7&distro=edge
 - pkg:apk/alpine/logger@2.42.4-r6?arch=aarch64&distro=edge
+- pkg:apk/alpine/logger@2.42.4-r6?arch=armhf&distro=edge
 - pkg:apk/alpine/logger@2.42.4-r6?arch=x86&distro=edge
 - pkg:apk/alpine/logger@2.42.4-r6?arch=x86_64&distro=edge
