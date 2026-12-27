@@ -164,3 +164,4 @@
 - pkg:apk/alpine/gcovr@8.6-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/gcovr@8.6-r1?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/gcovr@8.6-r2?arch=aarch64&distro=edge
+- pkg:apk/alpine/gcovr@8.6-r2?arch=armhf&distro=edge
