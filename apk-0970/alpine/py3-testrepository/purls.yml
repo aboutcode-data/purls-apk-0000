@@ -130,3 +130,4 @@
 - pkg:apk/alpine/py3-testrepository@0.0.20-r8?arch=x86_64&distro=edge
 - pkg:apk/alpine/py3-testrepository@0.0.20-r9?arch=aarch64&distro=edge
 - pkg:apk/alpine/py3-testrepository@0.0.20-r9?arch=armhf&distro=edge
+- pkg:apk/alpine/py3-testrepository@0.0.20-r9?arch=x86_64&distro=edge
