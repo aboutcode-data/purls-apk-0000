@@ -69,4 +69,5 @@
 - pkg:apk/alpine/perl-class-xsaccessor@1.19-r15?arch=x86_64&distro=edge
 - pkg:apk/alpine/perl-class-xsaccessor@1.19-r15?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/perl-class-xsaccessor@1.27-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/perl-class-xsaccessor@1.27-r0?arch=armhf&distro=edge
 - pkg:apk/alpine/perl-class-xsaccessor@1.27-r0?arch=x86_64&distro=edge
