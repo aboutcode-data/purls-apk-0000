@@ -63,4 +63,5 @@
 - pkg:apk/alpine/fungw-dev@1.2.2-r4?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/fungw-dev@1.2.2-r5?arch=aarch64&distro=edge
 - pkg:apk/alpine/fungw-dev@1.2.2-r5?arch=armhf&distro=edge
+- pkg:apk/alpine/fungw-dev@1.2.2-r5?arch=armv7&distro=edge
 - pkg:apk/alpine/fungw-dev@1.2.2-r5?arch=x86_64&distro=edge
