@@ -262,3 +262,4 @@
 - pkg:apk/alpine/jq-lite-doc@2.49-r0?arch=x86&distro=latest-stable
 - pkg:apk/alpine/jq-lite-doc@2.49-r0?arch=x86_64&distro=edge
 - pkg:apk/alpine/jq-lite-doc@2.49-r0?arch=x86_64&distro=latest-stable
+- pkg:apk/alpine/jq-lite-doc@3.01-r0?arch=aarch64&distro=edge
