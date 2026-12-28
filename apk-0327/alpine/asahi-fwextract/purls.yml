@@ -3,3 +3,4 @@
 - pkg:apk/alpine/asahi-fwextract@0.7.9-r1?arch=aarch64&distro=edge
 - pkg:apk/alpine/asahi-fwextract@0.7.9-r2?arch=aarch64&distro=edge
 - pkg:apk/alpine/asahi-fwextract@0.7.9-r2?arch=aarch64&distro=latest-stable
+- pkg:apk/alpine/asahi-fwextract@0.7.9-r3?arch=aarch64&distro=edge
