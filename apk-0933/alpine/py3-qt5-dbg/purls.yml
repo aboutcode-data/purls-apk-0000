@@ -63,4 +63,5 @@
 - pkg:apk/alpine/py3-qt5-dbg@5.15.12-r0?arch=aarch64&distro=edge
 - pkg:apk/alpine/py3-qt5-dbg@5.15.12-r0?arch=armhf&distro=edge
 - pkg:apk/alpine/py3-qt5-dbg@5.15.12-r0?arch=armv7&distro=edge
+- pkg:apk/alpine/py3-qt5-dbg@5.15.12-r0?arch=s390x&distro=edge
 - pkg:apk/alpine/py3-qt5-dbg@5.15.12-r0?arch=x86_64&distro=edge
