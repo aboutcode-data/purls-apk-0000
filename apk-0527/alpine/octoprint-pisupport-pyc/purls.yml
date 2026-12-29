@@ -27,3 +27,4 @@
 - pkg:apk/alpine/octoprint-pisupport-pyc@2025.7.23-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/octoprint-pisupport-pyc@2025.7.23-r2?arch=aarch64&distro=edge
 - pkg:apk/alpine/octoprint-pisupport-pyc@2025.7.23-r2?arch=armhf&distro=edge
+- pkg:apk/alpine/octoprint-pisupport-pyc@2025.7.23-r2?arch=armv7&distro=edge
