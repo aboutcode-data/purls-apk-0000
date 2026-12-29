@@ -129,4 +129,5 @@
 - pkg:apk/alpine/profanity@0.18.2-r1?arch=armhf&distro=edge
 - pkg:apk/alpine/profanity@0.18.2-r1?arch=armv7&distro=edge
 - pkg:apk/alpine/profanity@0.18.2-r1?arch=s390x&distro=edge
+- pkg:apk/alpine/profanity@0.18.2-r1?arch=x86&distro=edge
 - pkg:apk/alpine/profanity@0.4.5-r0?arch=armhf&distro=v3.1
