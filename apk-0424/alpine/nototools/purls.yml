@@ -116,6 +116,7 @@
 - pkg:apk/alpine/nototools@0.2.19-r4?arch=armhf&distro=edge
 - pkg:apk/alpine/nototools@0.2.19-r4?arch=armv7&distro=edge
 - pkg:apk/alpine/nototools@0.2.19-r4?arch=ppc64le&distro=edge
+- pkg:apk/alpine/nototools@0.2.19-r4?arch=riscv64&distro=edge
 - pkg:apk/alpine/nototools@0.2.19-r4?arch=s390x&distro=edge
 - pkg:apk/alpine/nototools@0.2.19-r4?arch=x86&distro=edge
 - pkg:apk/alpine/nototools@0.2.19-r4?arch=x86_64&distro=edge
