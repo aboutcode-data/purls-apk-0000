@@ -24,3 +24,4 @@
 - pkg:apk/alpine/lshell@0.9.18-r14?arch=armv7&distro=edge
 - pkg:apk/alpine/lshell@0.9.18-r14?arch=s390x&distro=edge
 - pkg:apk/alpine/lshell@0.9.18-r14?arch=x86&distro=edge
+- pkg:apk/alpine/lshell@0.9.18-r14?arch=x86_64&distro=edge
