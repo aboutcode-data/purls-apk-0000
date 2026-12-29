@@ -20,3 +20,4 @@
 - pkg:apk/alpine/py3-youtube-search-pyc@1.6.6-r7?arch=armhf&distro=edge
 - pkg:apk/alpine/py3-youtube-search-pyc@1.6.6-r7?arch=armv7&distro=edge
 - pkg:apk/alpine/py3-youtube-search-pyc@1.6.6-r7?arch=s390x&distro=edge
+- pkg:apk/alpine/py3-youtube-search-pyc@1.6.6-r7?arch=x86&distro=edge
