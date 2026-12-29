@@ -20,3 +20,4 @@
 - pkg:apk/alpine/py3-piccata-pyc@2.0.3-r4?arch=armhf&distro=edge
 - pkg:apk/alpine/py3-piccata-pyc@2.0.3-r4?arch=armv7&distro=edge
 - pkg:apk/alpine/py3-piccata-pyc@2.0.3-r4?arch=s390x&distro=edge
+- pkg:apk/alpine/py3-piccata-pyc@2.0.3-r4?arch=x86&distro=edge
