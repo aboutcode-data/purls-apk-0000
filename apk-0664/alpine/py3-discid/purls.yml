@@ -51,3 +51,4 @@
 - pkg:apk/alpine/py3-discid@1.4.2-r2?arch=armhf&distro=edge
 - pkg:apk/alpine/py3-discid@1.4.2-r2?arch=armv7&distro=edge
 - pkg:apk/alpine/py3-discid@1.4.2-r2?arch=s390x&distro=edge
+- pkg:apk/alpine/py3-discid@1.4.2-r2?arch=x86&distro=edge
