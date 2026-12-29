@@ -19,3 +19,4 @@
 - pkg:apk/alpine/py3-pysimplesoap@1.16.2-r9?arch=aarch64&distro=edge
 - pkg:apk/alpine/py3-pysimplesoap@1.16.2-r9?arch=armhf&distro=edge
 - pkg:apk/alpine/py3-pysimplesoap@1.16.2-r9?arch=armv7&distro=edge
+- pkg:apk/alpine/py3-pysimplesoap@1.16.2-r9?arch=s390x&distro=edge
