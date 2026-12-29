@@ -30,3 +30,4 @@
 - pkg:apk/alpine/ff2mpv-rust@1.1.7-r1?arch=armv7&distro=edge
 - pkg:apk/alpine/ff2mpv-rust@1.1.7-r1?arch=s390x&distro=edge
 - pkg:apk/alpine/ff2mpv-rust@1.1.7-r1?arch=x86&distro=edge
+- pkg:apk/alpine/ff2mpv-rust@1.1.7-r1?arch=x86_64&distro=edge
