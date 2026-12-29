@@ -10,6 +10,7 @@
 - pkg:apk/alpine/openscap-daemon-doc@0.1.10-r11?arch=aarch64&distro=edge
 - pkg:apk/alpine/openscap-daemon-doc@0.1.10-r11?arch=armhf&distro=edge
 - pkg:apk/alpine/openscap-daemon-doc@0.1.10-r11?arch=armv7&distro=edge
+- pkg:apk/alpine/openscap-daemon-doc@0.1.10-r11?arch=s390x&distro=edge
 - pkg:apk/alpine/openscap-daemon-doc@0.1.10-r9?arch=aarch64&distro=edge
 - pkg:apk/alpine/openscap-daemon-doc@0.1.10-r9?arch=armhf&distro=edge
 - pkg:apk/alpine/openscap-daemon-doc@0.1.10-r9?arch=armv7&distro=edge

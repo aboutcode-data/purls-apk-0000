@@ -45,3 +45,4 @@
 - pkg:apk/alpine/octoprint@1.11.8-r1?arch=aarch64&distro=edge
 - pkg:apk/alpine/octoprint@1.11.8-r1?arch=armhf&distro=edge
 - pkg:apk/alpine/octoprint@1.11.8-r1?arch=armv7&distro=edge
+- pkg:apk/alpine/octoprint@1.11.8-r1?arch=s390x&distro=edge
