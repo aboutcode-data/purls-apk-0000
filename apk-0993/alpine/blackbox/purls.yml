@@ -12,3 +12,4 @@
 - pkg:apk/alpine/blackbox@1.20220610-r2?arch=armv7&distro=edge
 - pkg:apk/alpine/blackbox@1.20220610-r2?arch=s390x&distro=edge
 - pkg:apk/alpine/blackbox@1.20220610-r2?arch=x86&distro=edge
+- pkg:apk/alpine/blackbox@1.20220610-r2?arch=x86_64&distro=edge
