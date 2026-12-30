@@ -95,3 +95,4 @@
 - pkg:apk/alpine/pass-otp-bash-completion@1.2.0_git20250809-r2?arch=x86&distro=edge
 - pkg:apk/alpine/pass-otp-bash-completion@1.2.0_git20250809-r2?arch=x86_64&distro=edge
 - pkg:apk/alpine/pass-otp-bash-completion@1.2.0_git20261209-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/pass-otp-bash-completion@1.2.0_git20261209-r0?arch=armhf&distro=edge

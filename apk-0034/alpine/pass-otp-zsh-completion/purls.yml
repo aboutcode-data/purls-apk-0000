@@ -1,1 +1,2 @@
 - pkg:apk/alpine/pass-otp-zsh-completion@1.2.0_git20261209-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/pass-otp-zsh-completion@1.2.0_git20261209-r0?arch=armhf&distro=edge
