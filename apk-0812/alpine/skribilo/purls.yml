@@ -43,3 +43,4 @@
 - pkg:apk/alpine/skribilo@0.10.0-r1?arch=x86_64&distro=latest-stable
 - pkg:apk/alpine/skribilo@0.10.0-r1?arch=x86_64&distro=v3.22
 - pkg:apk/alpine/skribilo@0.11.1-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/skribilo@0.11.1-r0?arch=armhf&distro=edge
