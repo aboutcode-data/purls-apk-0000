@@ -266,3 +266,4 @@
 - pkg:apk/alpine/typos@1.52.2-r1?arch=x86&distro=edge
 - pkg:apk/alpine/typos@1.52.2-r1?arch=x86_64&distro=edge
 - pkg:apk/alpine/typos@1.53.0-r0?arch=aarch64&distro=edge
+- pkg:apk/alpine/typos@1.53.0-r0?arch=armhf&distro=edge
